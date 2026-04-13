@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#1a1a2e"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <!-- Tytuł gry -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎰 JACKPOT BELLS 🎰"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#FFD700"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"/>
+
+    <!-- Informacje o grze -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="20dp"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/creditText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="💰 Środki: 1000"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/betText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="🎲 Zakład: 10"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:gravity="center"/>
+
+    </LinearLayout>
+
+    <!-- Automaty z symbolami -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"
+        android:background="#FFD700"
+        android:padding="15dp">
+
+        <TextView
+            android:id="@+id/slot1"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:text="🔔"
+            android:textSize="60sp"
+            android:gravity="center"
+            android:layout_margin="5dp"
+            android:background="#FFFFFF"/>
+
+        <TextView
+            android:id="@+id/slot2"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:text="🔔"
+            android:textSize="60sp"
+            android:gravity="center"
+            android:layout_margin="5dp"
+            android:background="#FFFFFF"/>
+
+        <TextView
+            android:id="@+id/slot3"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:text="🔔"
+            android:textSize="60sp"
+            android:gravity="center"
+            android:layout_margin="5dp"
+            android:background="#FFFFFF"/>
+
+    </LinearLayout>
+
+    <!-- Informacja o wygranej -->
+    <TextView
+        android:id="@+id/winText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🍀 Powodzenia! 🍀"
+        android:textSize="20sp"
+        android:textColor="#00FF00"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp"
+        android:gravity="center"
+        android:minHeight="60dp"/>
+
+    <!-- Przyciski sterowania -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/spinButton"
+            android:layout_width="200dp"
+            android:layout_height="60dp"
+            android:text="🎲 SPIN 🎲"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:backgroundTint="#FF4444"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="15dp"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/betButton"
+                android:layout_width="120dp"
+                android:layout_height="50dp"
+                android:text="Zmień zakład"
+                android:textSize="14sp"
+                android:backgroundTint="#4CAF50"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="10dp"/>
+
+            <Button
+                android:id="@+id/resetButton"
+                android:layout_width="120dp"
+                android:layout_height="50dp"
+                android:text="Reset gry"
+                android:textSize="14sp"
+                android:backgroundTint="#4CAF50"
+                android:textColor="#FFFFFF"/>
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Tabela wypłat -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="💰 WYPŁATY 💰\n🔔🔔🔔 = x10 + JACKPOT!\n💎💎💎 = x8  |  7️⃣7️⃣7️⃣ = x6\n📊📊📊 = x4  |  🍒🍒🍒 = x2\n2 takie same = x0.5"
+        android:textSize="12sp"
+        android:textColor="#FFFF88"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:background="#44000000"
+        android:padding="10dp"/>
+
+</LinearLayout>
